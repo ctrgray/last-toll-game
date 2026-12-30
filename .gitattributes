@@ -1,0 +1,2 @@
+# Keep Unix line endings so the script also runs in Git Bash on Windows
+*.sh text eol=lf

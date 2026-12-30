@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Last Toll">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#07090d">
+<title>The Last Toll</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hud" class="hide">
+  <div id="obj"><b></b><span></span></div>
+  <button id="bPause" aria-label="Pause">II</button>
+  <div id="boss"><span></span><i><b></b></i></div>
+  <div id="cross"><i></i><i></i><i></i><i></i><u></u></div>
+  <div id="guide"><i></i></div>
+  <div id="ammo"><b>∞</b><small>bolts</small></div>
+  <div id="lost"></div>
+  <div id="tip"></div>
+  <button id="bUse"></button>
+  <div id="sub"></div>
+  <div id="stick"><i></i></div>
+  <div id="aimStick"><i></i></div>
+  <button id="bAim" aria-label="Aim closer"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="12" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M24 5v12M24 31v12M5 24h12M31 24h12" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button>
+  <button id="bFire" aria-label="Fire"><svg viewBox="0 0 48 48"><path d="M24 5v36M24 5l-5 8h10zM8 24c4-10 28-10 32 0M8 24l16 9 16-9M19 41h10" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+</div>
+<div id="read" class="ov hide"><div class="paper"><h2></h2><p></p></div><small>Tap to close</small></div>
+<div id="card" class="ov hide"><div class="n"></div><h1></h1><div class="k"></div><button class="b"></button></div>
+<div id="title" class="ov">
+  <div class="tt"><h1>The Last Toll</h1><p class="s">A dark fairy tale with a crossbow</p></div>
+  <div class="mb" id="tBtns"></div>
+  <div class="h">
+    <p id="tHelp"></p>
+    <p class="best">Best on mobile in landscape mode, with headphones</p>
+  </div>
+  <a class="back" href="../" hidden>‹ Games</a>
+  <script>if (location.pathname.includes('/games/')) document.querySelector('a.back').hidden = false;</script>
+</div>
+<div id="ack" class="ov hide">
+  <div class="pn">
+    <h2>Acknowledgements</h2>
+    <p>The Last Toll is a free game, largely vibe coded: an AI model (Claude) wrote most of it from human prompts. Expect rough edges.</p>
+    <h3>If you like this, try</h3>
+    <p><i>NieR Replicant</i><br><i>Shadow of the Colossus</i><br><i>Dark Souls II</i><br><i>The Buried Giant</i>, a novel by Kazuo Ishiguro</p>
+    <p class="s">These are independent works, not connected with this game.</p>
+    <h3>Borrowed code</h3>
+    <p class="s">“Hash without Sine” by David Hoskins (MIT)<br>ACES filmic curve fit by Krzysztof Narkowicz (CC0)<br>mulberry32 random numbers (public domain)</p>
+    <p class="s">© 2026 ctgrizzly. Released under the MIT License.</p>
+  </div>
+  <button class="b">Back</button>
+</div>
+<div id="menu" class="ov hide"><div class="pn"><h2>Paused</h2><div class="mb" id="mBtns"></div><div id="mBody"></div></div></div>
+<div id="choice" class="ov hide"></div>
+<div id="end" class="ov hide"></div>
+<div id="err" class="ov hide"></div>
+<script src="engine.js"></script>
+<script src="world.js"></script>
+<script src="people.js"></script>
+<script src="actors.js"></script>
+<script src="audio.js"></script>
+<script src="story.js"></script>
+<script src="game.js"></script>
+<script src="levels.js"></script>
+</body>
+</html>
